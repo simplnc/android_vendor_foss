@@ -17,5 +17,6 @@ PRODUCT_PACKAGES += \
 	wifiinfo \
 	zcal \
 	athena \
-	prow
+	prow \
+	microg
 
