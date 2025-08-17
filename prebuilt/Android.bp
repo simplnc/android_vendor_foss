@@ -176,3 +176,12 @@ android_app_import {
                 enabled: false,
         },
 }
+
+android_app_import {
+        name: "microg",
+        apk: "microg/microg.apk",
+        presigned: true,
+        dex_preopt: {
+                enabled: false,
+        },
+}
